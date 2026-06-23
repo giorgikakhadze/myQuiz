@@ -16,7 +16,7 @@ const reset = document.querySelector(".reset")
     let value = input.value
     let li = document.createElement("li")
     if(h3.textContent === "რამდენი წლის ვარ?"){
-        if(value === "20"){
+        if(value === "21"){
           li.innerHTML = value;
           h3.textContent = "სად ვცხოვრობ?"
           input.value = ""
@@ -28,7 +28,7 @@ const reset = document.querySelector(".reset")
         }
     }
     else if(h3.textContent === "სად ვცხოვრობ?"){
-        if(value === "ბათუმი"){
+        if(value === "ბათუმი" || value === "ბათუმში"){
          li.innerHTML = value;
          h3.textContent = "რომელი ფერი მომწონს?"
          input.value = ""
@@ -44,7 +44,7 @@ const reset = document.querySelector(".reset")
          h3.textContent = "რისი გაკეთება მიყვარს თავისუფალ დროს?";
          input.value = ""
         }else{
-         li.innerHTML = "არასწორია!! კიდევ შეცდი";
+         li.innerHTML = "არასწორია!! კიდევ შეცდი ბრროოო";
          h3.textContent = "რისი გაკეთება მიყვარს თავისუფალ დროს?";
          input.value = ""
         }
@@ -94,6 +94,15 @@ const reset = document.querySelector(".reset")
     localStorage.clear()
     ul.innerHTML = ""
   })
+
+
+
+
+  
+
+
+
+
 
 
 
